@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pagina Interactiva</title>
+
+<style>
+body{
+    background:#f2f2f2;
+    font-family: Arial;
+    text-align:center;
+    margin-top:100px;
+}
+
+h1{
+    color:#333;
+}
+
+img{
+    width:300px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+img:hover{
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<h1>Mi Pagina Interactiva Con Audio</h1>
+
+<img src="imagen.jpg" onclick="toggleMusic()" alt="Imagen">
+
+<audio id="musica">
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let musica = document.getElementById("musica");
+
+function toggleMusic(){
+    if(musica.paused){
+        musica.play();
+    }else{
+        musica.pause();
+    }
+}
+</script>
+<p>Rafelina Liriano, Emmy Daniela Dotel, Maria Altagracia
+
+</body>
+</html>
